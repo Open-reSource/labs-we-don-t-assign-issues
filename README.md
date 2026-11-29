@@ -1,4 +1,4 @@
-<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/logo-title-dark.svg"><source media="(prefers-color-scheme: light)" srcset=".github/logo-title-light.svg"><img src=".github/logo-title-light.png" width="630" alt="We Don&#x27;t Assign Issues"></picture></h1>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/logo-title-dark.svg"><source media="(prefers-color-scheme: light)" srcset=".github/logo-title-light.svg"><img src=".github/logo-title-light.png" width="665" alt="We Don&#x27;t Assign Issues"></picture></h1>
 
 This repository contains a GitHub workflow allowing to send a message in an issue by simply attaching a "we don't assign issues" label to the issue.
 
